@@ -1,0 +1,105 @@
+* {
+    margin: auto;
+    padding: auto;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #a45fcc, #dcc9ee);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    color: #fff;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  }
+  
+  .header p {
+    font-size: 1.2rem;
+    font-weight: 400;
+    opacity: 0.85;
+  }
+  
+  .main-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: background 0.3s ease;
+    align-content: center;
+    
+  }
+  
+  .card:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+  
+  .card h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 0.3rem;
+  }
+  
+  .card p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  
+  .call-to-action {
+    grid-column: 1 / -1;
+    background: #5f97ff;
+    background: linear-gradient(135deg, #5f9fff, #7baffe);
+    color: #222;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(95, 159, 255, 0.6);
+  }
+  
+  .call-to-action h2 {
+    color: #222;
+  }
+  
+  .btn-primary {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 2rem;
+    background: #222;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background: #444;
+  }
+  
+  .footer {
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.7;
+    padding: 1rem 0;
+  }  

@@ -1,0 +1,110 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #d3bbfb);
+  color: #333;
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h3 {
+  color: #491a7e;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  border-left: 5px solid #683fb5;
+  padding-left: 10px;
+  align-self: flex-start;
+  width: 80%;
+  max-width: 900px;
+}
+
+p {
+  color: #555;
+  font-size: 1rem;
+  width: 80%;
+  max-width: 900px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+#customers {
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #fff;
+  animation: fadeIn 0.6s ease;
+}
+
+#customers th {
+  background-color: #6c3fb5;
+  color: white;
+  text-align: left;
+  padding: 14px;
+  font-size: 1rem;
+}
+
+#customers td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+/* Alternar color de filas */
+#customers tr:nth-child(even) {
+  background-color: #f5f7fa;
+}
+
+/* Hover fila */
+#customers tr:hover {
+  background-color: #e8eaf6;
+  transition: background-color 0.3s ease;
+}
+
+/* Bordes suaves */
+#customers th:first-child,
+#customers td:first-child {
+  border-top-left-radius: 12px;
+}
+
+#customers th:last-child,
+#customers td:last-child {
+  border-top-right-radius: 12px;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 700px) {
+  #customers {
+    width: 95%;
+    font-size: 0.9rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+    width: 95%;
+  }
+
+  p {
+    width: 95%;
+  }
+
+  #customers th, #customers td {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,6 @@
+<div>
+    <h1>Registro de Nombres (componente padre)</h1>
+    <input type="text" #nameInput placeholder="ingresa un nombre">
+    <button (click)="addName(nameInput.value); nameInput.value=''">Agregar nombre</button>
+    <app-hijo3></app-hijo3>
+</div>

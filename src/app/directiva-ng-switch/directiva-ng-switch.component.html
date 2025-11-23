@@ -1,0 +1,19 @@
+<header class="menu">
+    <nav>
+        <ul>
+            <li (click)="componente=1">Clases</li>
+            <li (click)="componente=2">Enlace Propiedades</li>
+            <li (click)="componente=3">Variables de plantilla</li>
+            <li (click)="componente=4">Directiva ngIf</li>
+            <li (click)="componente=5">Directiva ngFor</li>
+        </ul>
+    </nav>
+</header>
+<div [ngSwitch]="componente">
+    <div *ngSwitchCase="1"><app-clases></app-clases></div>
+    <div *ngSwitchCase="2"><app-enlace-propiedades></app-enlace-propiedades></div>
+    <div *ngSwitchCase="3"><app-varibles-plantilla></app-varibles-plantilla></div>
+    <div *ngSwitchCase="4"><app-directia-ng-if></app-directia-ng-if></div>
+    <div *ngSwitchCase="5"><app-maestro></app-maestro></div>
+    <div *ngSwitchDefault><app-directia-ng-if></app-directia-ng-if></div>
+</div>

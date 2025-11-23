@@ -1,0 +1,15 @@
+<div class="conteiner">
+    <h1>Directiva ngIf/else </h1>
+    <img src="https://preview.redd.it/cute-seals-v0-fy13b2ko9ucf1.jpg?width=640&crop=smart&auto=webp&s=8f636aba0ea1455a936804c5460cad5fea291aa1" alt="">
+    <ng-template #aviso>
+        <input type="button" value="Mas informacion " class="info" (click)="MostrarInfo = true">
+    </ng-template>
+    <div class="card" *ngIf="MostrarInfo; else aviso ">
+        <h1>Mascotas <input type="button" value="X" class="cerrar" (click)="MostrarInfo = false"></h1>
+        <p>Las focas son animales increíblemente tiernos, con sus grandes ojos brillantes y bigotes sensibles que las hacen ver curiosas y juguetonas. 
+            Las crías nacen con un pelaje blanco y esponjoso que parece de peluche, y las madres las reconocen por su olor y su voz, cuidándolas con mucha dedicación. 
+            Les encanta descansar juntas en la arena o el hielo, apilándose como si fueran almohadas vivientes, y en el agua son muy juguetonas, 
+            nadando en círculos o persiguiendo burbujas. Además, emiten sonidos graciosos y expresivos que las hacen aún más encantadoras.
+        </p>
+    </div>
+</div>

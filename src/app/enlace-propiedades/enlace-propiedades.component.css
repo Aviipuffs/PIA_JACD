@@ -1,0 +1,36 @@
+*{
+    font-family: Roboto,  sans-serif;
+    margin: 0px;
+}
+.header{
+    text-align: center;
+}
+.miniaturas{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100px;
+    height: 425px;
+}
+.minuatura{
+    height: 100px;
+    aspect-ratio: 1;
+}
+.miniatura:hover{
+    cursor: pointer;
+}
+.conteiner{
+    display: flex;
+    width: max-content;
+    margin: 10px;
+}
+.selecionada{
+    height: 425px;
+    aspect-ratio: 1;
+    margin-left: 25px;
+}
+.all{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}

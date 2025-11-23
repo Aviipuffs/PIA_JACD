@@ -1,0 +1,5 @@
+<div>
+    <h2>componente hijo</h2>
+    <input type="text" placeholder="ingresa un mensaje" #InputMensaje>
+    <button (click)="enviarMensaje (InputMensaje.value); InputMensaje.value=''">Enviar Mensaje al Padre</button>
+</div>

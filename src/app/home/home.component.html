@@ -1,0 +1,9 @@
+<div class="conteiner">
+    <h1>Pagina principal</h1>
+    <p>Bienvenido a la home page</p>
+    <ul>
+        <li *ngFor="let id of [1, 2, 3, 4, 5 ]">
+            <a [routerLink]="['/details', id]">Ir a detalles del Id: #{{id}}</a>
+        </li>
+    </ul>
+</div>

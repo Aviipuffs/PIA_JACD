@@ -1,0 +1,17 @@
+<div class="conteiner">
+    <h1>Directiva NgFor</h1>
+    <div class="conteiner1">
+        <div class="card" *ngFor="let maestro of ListaMaestros; let i = index" >
+            <div class="datos">
+                <img [src]="maestro.img_url" [alt]="i">
+                <b>nombre:</b> {{ maestro.nombre }} <br>
+                <b>edad:</b> {{ maestro.edad }} <br>
+                <b>materia:</b> {{ maestro.materia }} <br>
+                <b>activo:</b> {{ maestro.activo }} <br>
+                <div class="boton">
+                    <input type="button" value="Contacto" class="info">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

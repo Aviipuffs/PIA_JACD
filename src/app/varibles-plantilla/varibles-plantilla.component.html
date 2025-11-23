@@ -1,0 +1,20 @@
+<div class="">
+    <h1>Variables de plantilla</h1>
+    <label for="nombre">Nombre: </label>
+    <input type="text" placeholder="ingresa tu nombre" #name>
+    
+    <label for="apellido">Apellido: </label>
+    <input type="text" placeholder="ingresa tu apellido" #lastname>
+
+    <label for="correo">Correo: </label>
+    <input type="text" placeholder="ingresa tu corre" #mail>
+
+    <label for="telefono">Telefono: </label>
+    <input type="text" placeholder="ingresa tu telefono" #phone>
+
+    <input type="submit" class="enviar" value="Imprimir" (click)="MostrarDatos(name.value, lastname.value, mail.value, phone.value)">
+
+    <label for="datos">Datos: </label>
+      <textarea readonly name="datos" id="" cols="30" rows="10">{{ datos }}</textarea>
+    <input type="submit" class="limpiar" value="limpiar" (click)="datos = ''">
+</div>
