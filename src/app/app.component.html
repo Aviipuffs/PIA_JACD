@@ -1,38 +1,45 @@
-<div class="index-container">
-    <header class="header">
-        <h1>P.I.A – Módulos</h1>
-        <p>Selecciona la etapa que deseas visualizar</p>
-    </header>
+<div class="layout">
 
-    <section class="modules-grid">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2></h2>
+        <nav>
+            <ul>
+                <li><a href="#etapa3">Etapa 3 y 4</a></li>
+                <li><a href="#etapa2">Etapa 2</a></li>
+            </ul>
+        </nav>
+    </aside>
 
-        <div class="module-card">
-            <div class="module-header">
-                <h2>Etapa 4 y 3</h2>
-                <span class="tag">Componentes</span>
-            </div>
+    <!-- Main Content -->
+    <main class="content">
+
+        <header class="main-header">
+            <h1>PIA</h1>
+            <p>JOSE ALFREDO CERVANTES DUELOS</p>
+        </header>
+
+        <section id="etapa3" class="module-section">
+            <h2>Etapa 4 y 3</h2>
             <p>
-                Contenido del padre 3 en adelante corresponde a etapa 4 — 
-                <code>&lt;app-etapa3&gt;&lt;/app-etapa3&gt;</code>
+                ETAPA 4 Y 3
             </p>
-            <div class="module-render">
+
+            <div class="module-container">
                 <app-etapa3></app-etapa3>
             </div>
-        </div>
+        </section>
 
-        <div class="module-card">
-            <div class="module-header">
-                <h2>Etapa 2</h2>
-                <span class="tag">Directivas</span>
-            </div>
+        <section id="etapa2" class="module-section">
+            <h2>Etapa 2</h2>
             <p>
-                Contenido relacionado:
-                <code>&lt;app-directiva-ng-switch&gt;</code>
+                DIRECTIVAS
             </p>
-            <div class="module-render">
+
+            <div class="module-container">
                 <app-directiva-ng-switch></app-directiva-ng-switch>
             </div>
-        </div>
+        </section>
 
-    </section>
+    </main>
 </div>

@@ -1,102 +1,162 @@
-/* ======== Estilos generales ======== */
+/* ----------- GENERAL ----------- */
 body {
+    margin: 0;
     font-family: "Poppins", sans-serif;
-    background: #eef2f7;
-    margin: 0;
-    padding: 30px;
-    color: #2c3e50;
+    background-color: #fff8e6; /* Amarillo muy claro */
+    color: #5a3d1e; /* Café suave */
 }
 
-/* ======== Contenedor principal ======== */
-.index-container {
-    max-width: 2000px;
-    margin: auto;
-}
-
-/* ======== Encabezado ======== */
-.header {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.header h1 {
-    font-size: 32px;
-    font-weight: 700;
-    color: #1b3c73;
-}
-
-.header p {
-    font-size: 16px;
-    color: #5a6b82;
-}
-
-/* ======== Grid de módulos ======== */
-.modules-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
-    gap: 25px;
-}
-
-/* ======== Tarjetas de módulo ======== */
-.module-card {
-    background: #ffffff;
-    padding: 20px;
-    border-radius: 16px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    transition: 0.3s ease-in-out;
-    border-left: 6px solid #1b3c73;
-}
-
-.module-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
-}
-
-/* ======== Encabezado dentro de tarjeta ======== */
-.module-header {
+/* Layout general */
+.layout {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
 }
 
-.module-header h2 {
-    margin: 0;
+/* ----------- SIDEBAR ----------- */
+.sidebar {
+    width: 220px;
+    background: #ffb347; /* Naranja suave */
+    color: #5a3d1e;
+    min-height: 100vh;
+    padding: 20px;
+    box-shadow: 3px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    margin-top: 0;
     font-size: 22px;
-    font-weight: 600;
-    color: #1b3c73;
 }
 
-/* Etiqueta */
-.tag {
-    background: #e0ecff;
-    color: #1b3c73;
-    padding: 5px 12px;
-    border-radius: 10px;
-    font-size: 12px;
-    font-weight: 600;
+.sidebar nav ul {
+    list-style: none;
+    margin: 20px 0 0;
+    padding: 0;
 }
 
-/* ======== Texto ======== */
-.module-card p {
-    font-size: 14px;
-    color: #4a5568;
-    margin-top: 15px;
+.sidebar nav ul li {
+    margin-bottom: 12px;
 }
 
-/* Código */
-.module-card code {
-    background: #eef3fb;
-    padding: 4px 8px;
+.sidebar nav ul li a {
+    text-decoration: none;
+    color: #5a3d1e;
+    font-size: 16px;
+    display: block;
+    padding: 8px 10px;
     border-radius: 6px;
-    color: #1b3c73;
-    font-weight: 500;
+    transition: 0.3s;
+    background-color: #ffd27f; /* Amarillo pastel */
 }
 
-/* Área donde se renderiza el componente */
-.module-render {
-    margin-top: 20px;
-    padding: 15px;
-    background: #f7f9fc;
-    border-radius: 12px;
-    border: 1px solid #e3e8ef;
+.sidebar nav ul li a:hover {
+    background-color: #ff9b3d; /* Naranja fuerte */
+    color: white;
 }
+
+/* ----------- MAIN CONTENT ----------- */
+.content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Header principal */
+.main-header h1 {
+    margin: 0;
+    color: #d17a22; /* Naranja elegante */
+}
+
+.main-header p {
+    margin-top: 5px;
+    color: #8a5425;
+}
+
+/* ----------- SECCIONES ----------- */
+.module-section {
+    margin-bottom: 40px;
+    background: white;
+    padding: 20px;
+    border-left: 5px solid #ff9b3d;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.module-section h2 {
+    margin-top: 0;
+    color: #d16921;
+}
+
+.module-section code {
+    background: #fff0cc;
+    padding: 2px 5px;
+    border-radius: 4px;
+    color: #b05815;
+}
+
+/* ----------- RENDER DEL COMPONENTE ----------- */
+.module-container {
+    margin-top: 15px;
+    padding: 15px;
+    background: #fff7da;
+    border: 1px solid #ffd38a;
+    border-radius: 6px;
+}
+.module-container h3 {
+    margin-top: 0;
+    color: #c66e1f;
+}
+.module-container pre {
+    background: #fff0cc;
+    padding: 10px;
+    overflow-x: auto;
+    color: #b05815;
+    border-radius: 4px;
+}
+.module-container code {
+    background: #fff0cc;
+    padding: 2px 5px;
+    border-radius: 4px;
+    color: #b05815;
+}
+.module-container .output {
+    margin-top: 15px;
+    padding: 10px;
+    background: #ffefc1;
+    border: 1px solid #ffd38a;
+    border-radius: 4px;
+    color: #5a3d1e;
+}
+/* Botón de acción */
+.action-button {
+    background-color: #ff9b3d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.action-button:hover {
+    background-color: #d1671a;
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        box-shadow: none;
+    }
+    .content {
+        padding: 20px 15px;
+    }
+}
+   
+/* ===== RESPONSIVO ===== */
+@media (max-width: 600px) {
+    .conteiner, .container {
+        width: 95%;
+        padding: 20px;
+    }
+    }

@@ -2,24 +2,24 @@
 * {
     font-family: Roboto, sans-serif;
     box-sizing: border-box;
-    margin: auto;
+    margin: 0;
 }
 
 /* Contenedor principal */
 .container {
-    background-color: #ffffff;
+    background-color: #fff7da;   /* Amarillo claro */
     border-radius: 6px;
     padding: 30px 40px;
     width: 440px;
-    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #ffa726; /* Naranja */
 }
 
 /* Título */
 h1 {
     margin-bottom: 20px;
-    text-align: center;
+    text-align: left;
     font-size: 24px;
-    color: #2c3e50;
+    color: #d67a1c;  /* Naranja oscuro */
 }
 
 /* Campos de entrada */
@@ -28,22 +28,22 @@ input[type="password"] {
     width: 100%;
     padding: 12px 16px;
     margin: 10px 0;
-    border: 1px solid #ccc;
+    border: 1px solid #ffbb70; 
     border-radius: 4px;
     font-size: 15px;
-    background-color: #fafafa;
+    background-color: #fffaf1;
     color: #333;
 }
 
-/* Input especial con borde distinto (puedes mantener si se usa solo en algunos casos) */
-input[type="text"].error {
-    border-color: #c58484;
+/* Input con error */
+input.error {
+    border-color: #ff6f6f;
 }
 
 /* Botón habilitado */
 .enviar {
     width: 100%;
-    background-color: #4CAF50;
+    background-color: #ffa726; /* Naranja */
     color: white;
     padding: 14px 20px;
     margin: 16px 0 8px;
@@ -53,15 +53,15 @@ input[type="text"].error {
     font-size: 15px;
 }
 
-/* Hover del botón */
+/* Hover */
 .enviar:hover {
-    background-color: #45a049;
+    background-color: #e68a1e;
 }
 
 /* Botón deshabilitado */
 .deshablitado,
 .enviar:disabled {
-    background-color: #c8e6c9;
+    background-color: #ffe0a3; /* Amarillo apagado */
     color: #6d6d6d;
     cursor: not-allowed;
 }
@@ -69,8 +69,8 @@ input[type="text"].error {
 /* Alerta de error */
 .alerta {
     background-color: #ffe5e5;
-    color: #d32f2f;
-    border: 1px solid #f5c2c2;
+    color: #c0392b;
+    border: 1px solid #f5b7b1;
     border-radius: 4px;
     padding: 10px 15px;
     margin-top: -5px;

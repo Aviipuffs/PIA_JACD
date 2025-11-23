@@ -1,30 +1,30 @@
-/* Contenedor del componente padre */
+/* Contenedor general */
 div {
     max-width: 500px;
     margin: 40px auto;
-    padding: 30px;
-    background-color: #ffffff;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    background-color: #fff7e0; /* Amarillo suave */
+    border: 1px solid #f2c16b; /* Naranja claro */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 152, 0, 0.2); /* Sombra naranja */
     font-family: 'Roboto', sans-serif;
 }
 
 /* Título */
 h1 {
     font-size: 24px;
-    margin-bottom: 20px;
-    color: #2c3e50;
+    margin-bottom: 15px;
+    color: #e68100; /* Naranja fuerte */
     text-align: center;
 }
 
-/* Párrafo del mensaje */
+/* Mensaje */
 p {
     font-size: 16px;
-    color: #555;
+    color: #6a4b16; /* Café-naranja */
     margin-bottom: 20px;
-    background-color: #f4f4f4;
-    padding: 10px 15px;
-    border-left: 4px solid #4CAF50;
-    border-radius: 4px;
+    background-color: #ffe8c2; /* Fondo naranja pastel */
+    padding: 12px 15px;
+    border-left: 4px solid #ff9800; /* Naranja vivo */
+    border-radius: 5px;
 }

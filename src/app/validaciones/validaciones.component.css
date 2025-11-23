@@ -1,64 +1,73 @@
-*{
+/* Estilos base */
+* {
     font-family: Roboto, sans-serif;
-    margin: auto;
+    margin: 0;
 }
-input[type=text]{
+
+/* Inputs */
+input[type=text],
+input[type=password] {
     width: 100%;
     padding: 12px 20px;
     margin: 8px 0;
     display: inline-block;
-    border: 1px solid #ccc;
+    border: 1px solid #e0a458;
     border-radius: 4px;
     box-sizing: border-box;
+    background-color: #fff7e0; /* Amarillo suave */
 }
-input[typé=password] {
+
+/* Botón habilitado */
+.enviar {
     width: 100%;
-    padding: 12px 20px;
-    margin: 8px 0;
-    display: inline-block;
-    border: 1px solid #ccc;
-    box-sizing: border-box;
-}
-.enviar{
-    width: 100%;
-    background-color: #4CAF50;
+    background-color: #ff9800; /* Naranja */
     color: white;
     padding: 14px 20px;
     margin: 8px 0;
     border: none;
     border-radius: 4px;
-    cursor: auto;
+    cursor: pointer;
 }
-.deshabilitado{
+
+.enviar:hover {
+    background-color: #e68900; /* Naranja más fuerte */
+}
+
+/* Botón deshabilitado */
+.deshabilitado {
     width: 100%;
-    background-color: #4caf4f62;
+    background-color: #ff98005c; /* Naranja transparente */
     color: white;
     padding: 14px 20px;
     margin: 8px 0;
     border: none;
     border-radius: 4px;
-    cursor: auto;
+    cursor: not-allowed;
 }
-.enviar:hover{
-    background-color: #45a049;
-}
-.conteiner{
+
+/* Contenedor */
+.conteiner {
     border-radius: 5px;
-    background-color: #e4e4e4;
+    background-color: #fff3c4; /* Amarillo pastel */
     padding: 20px;
     width: 440px;
+    margin-left: 0; /* Alineado a la izquierda */
 }
-h1{
+
+/* Título */
+h1 {
     margin-bottom: 10px;
-    text-align: center;
+    text-align: left; /* Alineado a la izquierda */
+    color: #e68300;
 }
-.alerta{
+
+/* Alerta */
+.alerta {
     border: none;
     border-radius: 5px;
-    background-color: #ff8d8d;
-    color: #d32424;
-    padding: 5px;
+    background-color: #ffe0b2; /* Fondo naranja claro */
+    color: #bf360c; /* Naranja oscuro */
+    padding: 5px 50px;
     margin-top: -10px;
     margin-bottom: 10px;
-    padding-left: 50px;
 }

@@ -1,8 +1,7 @@
-div{
-    border: 1px dotted gray;
-    border-radius: 5px;
-    padding: 10px;
-    padding: 0px;
-    margin-left: 0px;
-    background-color: #e5eef5;
+div {
+    border: 1px dotted #7d8da1;
+    border-radius: 8px;
+    padding: 12px 16px;
+    background-color: #eaf1f8;
+    font-family: "Poppins", sans-serif;
 }

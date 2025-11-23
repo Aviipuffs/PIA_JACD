@@ -3,10 +3,10 @@ div {
     max-width: 500px;
     margin: 40px auto;
     padding: 30px;
-    background-color: #ffffff;
-    border: 1px solid #ddd;
+    background-color: #fff9e6; /* Amarillo muy suave */
+    border: 1px solid #f2c068; /* Naranja claro */
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(255, 152, 0, 0.25); /* Sombra naranja suave */
     font-family: 'Roboto', sans-serif;
 }
 
@@ -14,17 +14,17 @@ div {
 h1 {
     font-size: 24px;
     margin-bottom: 20px;
-    color: #2c3e50;
+    color: #e67e00; /* Naranja fuerte */
     text-align: center;
 }
 
 /* Párrafo del mensaje */
 p {
     font-size: 16px;
-    color: #555;
+    color: #6d4b1f; /* Café anaranjado */
     margin-bottom: 20px;
-    background-color: #f4f4f4;
+    background-color: #ffe3b8; /* Naranja pastel */
     padding: 10px 15px;
-    border-left: 4px solid #4CAF50;
+    border-left: 4px solid #ff9800; /* Naranja vivo */
     border-radius: 4px;
 }

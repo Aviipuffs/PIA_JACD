@@ -1,38 +1,43 @@
 
-/* Estilos para la barra de navegación */
+/* Contenedor del menú */
+nav {
+    background-color: #ffa726; /* Naranja */
+    padding: 10px 20px;
+}
+
+/* Lista horizontal */
 nav ul {
-  list-style: none;
-  display: flex;
-  gap: 24px;
-  background-color: #556e86;
-  padding: 12px 24px;
-  margin: 0;
-  justify-content: center;
-  align-items: center;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
 }
 
-/* Estilos para los enlaces de navegación */
-nav a {
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 1rem;
-  transition: all 0.3s ease;
+/* Elementos */
+nav ul li {
+    margin: 0;
+    padding: 0;
 }
 
-/* Hover con efecto más suave */
-nav a:hover {
-  text-decoration: underline;
-  color: #bbdefb;
+/* Links */
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: block;
+    transition: background 0.3s;
 }
 
-/* Encabezado centrado y con mejor tipografía */
-h2 {
-  text-align: center;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 2rem;
-  margin-top: 24px;
-  color: #333;
+/* Hover */
+nav ul li a:hover {
+    background-color: #e68a1e; /* Naranja más oscuro */
+}
+
+/* Para identificar la ruta activa (Angular RouterLinkActive) */
+.active {
+    background-color: #ffd54f; /* Amarillo */
+    color: #5a3d1e;            /* Café suave */
 }

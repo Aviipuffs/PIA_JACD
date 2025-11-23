@@ -7,11 +7,11 @@ import { Component } from '@angular/core';
 })
 export class MaestroComponent {
  ListaMaestros:Maestro[]=[
-    {nombre: "Juan Obregon", edad: 30, materia:"POO", activo: true, img_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7i-bSacOgwyfRgTLiJ2H9hqqNRVJjdMofcg&s"},
-    {nombre: "Esmeralda garcia", edad: 33, materia:"redes", activo: true, img_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7i-bSacOgwyfRgTLiJ2H9hqqNRVJjdMofcg&s"},
-    {nombre: "Sonia Sanchez", edad: 36, materia:"angular", activo: true, img_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7i-bSacOgwyfRgTLiJ2H9hqqNRVJjdMofcg&s"},
-    {nombre: "Ricardo Anaya", edad: 40, materia:"visual", activo: true, img_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7i-bSacOgwyfRgTLiJ2H9hqqNRVJjdMofcg&s"},
-    {nombre: "Humberto Mainez", edad: 22, materia:"C#", activo: true, img_url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7i-bSacOgwyfRgTLiJ2H9hqqNRVJjdMofcg&s"}
+  {nombre: "María López", edad: 28, materia:"Bases de Datos", activo: true, img_url: "https://www.cinconoticias.com/wp-content/uploads/tipos-de-profesores.1.jpg"},
+  {nombre: "Carlos Méndez", edad: 35, materia:"Desarrollo Web", activo: true, img_url: "https://www.cinconoticias.com/wp-content/uploads/tipos-de-profesores.1.jpg"},
+  {nombre: "Ana Villalobos", edad: 31, materia:"Inteligencia Artificial", activo: true, img_url: "https://www.cinconoticias.com/wp-content/uploads/tipos-de-profesores.1.jpg"},
+  {nombre: "Fernando Ríos", edad: 42, materia:"Ciberseguridad", activo: true, img_url: "https://www.cinconoticias.com/wp-content/uploads/tipos-de-profesores.1.jpg"},
+  {nombre: "Patricia Duarte", edad: 27, materia:"Programación Móvil", activo: true, img_url: "https://www.cinconoticias.com/wp-content/uploads/tipos-de-profesores.1.jpg"}
   ];
 }
 export interface Maestro{

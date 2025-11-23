@@ -1,96 +1,78 @@
-ody {
-  margin: 0;
+/* ===== Estilos generales ===== */
+body {
   font-family: "Poppins", sans-serif;
-  background: linear-gradient(135deg, #e8f0fe, #d3bbfb);
-  color: #333;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 40px 15px;
+  background-color: #fff7ed; /* Beige cálido */
+  color: #5a3e2b; /* Marrón suave */
+  margin: 0;
+  padding: 0;
+  text-align: right; /* Todo el texto hacia la derecha */
 }
 
+/* ===== Contenedor principal ===== */
 .conteiner {
-  background-color: #ffffff;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
-  border-radius: 18px;
-  width: 85%;
+  background-color: #ffe8d6; /* Fondo claro cálido */
+  width: 80%;
   max-width: 800px;
-  padding: 35px;
-  text-align: center;
-  animation: fadeIn 0.6s ease;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 0; /* Bordes rectos */
+  box-shadow: none; /* Sin sombra */
+  text-align: right; /* Contenido alineado a la derecha */
+  border: 2px solid #e29578; /* Borde sutil */
 }
 
+/* ===== Título ===== */
 .conteiner h1 {
-  color: #241a7e;
-  font-size: 2rem;
+  color: #d1664a; /* Naranja cálido */
   margin-bottom: 10px;
+  text-align: right;
 }
 
+/* ===== Párrafo de bienvenida ===== */
 .conteiner p {
-  color: #555;
-  font-size: 1.1rem;
+  font-size: 18px;
+  color: #6b4b3e;
   margin-bottom: 25px;
+  text-align: right;
 }
 
-ul {
+/* ===== Lista ===== */
+.conteiner ul {
   list-style: none;
   padding: 0;
-  margin: 0 auto;
-  width: fit-content;
-  text-align: left;
+  margin: 0;
 }
 
-ul li {
+/* ===== Elementos de la lista ===== */
+.conteiner li {
   margin: 10px 0;
+  text-align: right;
 }
 
-ul li a {
-  display: inline-block;
+/* ===== Enlaces ===== */
+.conteiner a {
   text-decoration: none;
-  color: #641ee5;
+  color: #fff7ed;
+  background-color: #e29578; /* Terracota */
+  padding: 10px 18px;
+  border-radius: 0; /* Bordes rectos */
   font-weight: 600;
-  background-color: #e3f2fd;
-  padding: 10px 16px;
-  border-radius: 12px;
-  transition: all 0.3s ease;
-  box-shadow: 0 3px 10px rgba(30, 136, 229, 0.2);
+  transition: background-color 0.3s ease;
+  display: inline-block;
 }
 
-/* Hover */
-ul li a:hover {
-  background-color: #641ee5;
-  color: #fff;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(30, 136, 229, 0.4);
+/* ===== Efecto hover ===== */
+.conteiner a:hover {
+  background-color: #d1664a; /* Más oscuro */
 }
 
-/* ===== ANIMACIÓN ===== */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(15px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* ===== RESPONSIVO ===== */
+/* ===== Responsive ===== */
 @media (max-width: 600px) {
+  body {
+    text-align: right;
+  }
   .conteiner {
-    width: 95%;
-    padding: 25px;
-  }
-
-  .conteiner h1 {
-    font-size: 1.6rem;
-  }
-
-  ul li a {
-    width: 100%;
-    text-align: center;
-    padding: 12px;
+    width: 90%;
+    padding: 20px;
   }
 }
